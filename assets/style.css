@@ -198,8 +198,16 @@ main h1 {
   .card {
     width: 47%;
   }
-
   #lastCard {
+    display: none;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .card {
+    width: 30%;
+  }
+  #preLastCard {
     display: none;
   }
 }
@@ -218,12 +226,25 @@ main h1 {
   color: #6d1902;
 }
 
+@media screen and (min-width: 768px) {
+  .description {
+    justify-content: center;
+  }
+}
+
 .type {
   margin: 5%;
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
+}
+
+@media screen and (min-width: 768px) {
+  .type {
+    padding: 6%;
+    text-align: center;
+  }
 }
 
 .type * {
@@ -241,6 +262,12 @@ main h1 {
   }
 }
 
+@media screen and (min-width: 768px) {
+  .type h4 {
+    font-size: 80%;
+  }
+}
+
 .type p {
   font-size: 100%;
 }
@@ -248,6 +275,12 @@ main h1 {
 @media screen and (min-width: 640px) {
   .type p {
     font-size: 70%;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .type p {
+    font-size: 50%;
   }
 }
 
@@ -259,6 +292,12 @@ main h1 {
 @media screen and (min-width: 640px) {
   .price {
     font-size: 100%;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .price {
+    font-size: 80%;
   }
 }
 
@@ -278,5 +317,12 @@ main h1 {
 @media screen and (min-width: 640px) {
   .card button {
     font-size: 70%;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .card button {
+    font-size: 60%;
+    padding: 8px;
   }
 }
