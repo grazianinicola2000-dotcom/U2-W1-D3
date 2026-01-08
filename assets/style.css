@@ -176,6 +176,14 @@ main h1 {
   }
 }
 
+@media screen and (min-width: 768px) {
+  main h1 {
+    padding: 0;
+    margin: 20px 0;
+    margin-bottom: 30px;
+  }
+}
+
 /* CARDS */
 
 #cards {
@@ -212,6 +220,24 @@ main h1 {
   }
 }
 
+@media screen and (min-width: 1024px) {
+  .card {
+    width: 22%;
+  }
+  #preLastCard {
+    display: flex;
+  }
+}
+
+@media screen and (min-width: 1280px) {
+  .card {
+    width: 18%;
+  }
+  #lastCard {
+    display: flex;
+  }
+}
+
 .card img {
   width: 100%;
   border-top-left-radius: 50px;
@@ -228,7 +254,14 @@ main h1 {
 
 @media screen and (min-width: 768px) {
   .description {
-    justify-content: center;
+    justify-content: space-around;
+    margin: 15px 0;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .description {
+    margin: 5px 0;
   }
 }
 
@@ -242,7 +275,7 @@ main h1 {
 
 @media screen and (min-width: 768px) {
   .type {
-    padding: 6%;
+    margin: 0;
     text-align: center;
   }
 }
@@ -265,6 +298,14 @@ main h1 {
 @media screen and (min-width: 768px) {
   .type h4 {
     font-size: 80%;
+    padding: 0 5%;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .type h4 {
+    padding: 0;
+    font-size: 60%;
   }
 }
 
@@ -279,6 +320,12 @@ main h1 {
 }
 
 @media screen and (min-width: 768px) {
+  .type p {
+    font-size: 70%;
+  }
+}
+
+@media screen and (min-width: 1024px) {
   .type p {
     font-size: 50%;
   }
@@ -298,6 +345,12 @@ main h1 {
 @media screen and (min-width: 768px) {
   .price {
     font-size: 80%;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .price {
+    font-size: 60%;
   }
 }
 
@@ -323,6 +376,24 @@ main h1 {
 @media screen and (min-width: 768px) {
   .card button {
     font-size: 60%;
-    padding: 8px;
+    padding: 9px;
+    width: 40%;
+    margin-bottom: 10px;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .card button {
+    width: 50%;
+    padding: 15px;
+    font-size: 73%;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .card button {
+    padding: 7px;
+    font-size: 50%;
+    margin-bottom: 5px;
   }
 }
